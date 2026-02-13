@@ -1,6 +1,6 @@
 # Prompt Evaluation Framework
 
-A production-style, educational framework for comparing prompting strategies on math word problems using **OpenRouter** and the free **Llama 3.2 3B Instruct** model.
+A production-style, educational framework for comparing prompting strategies on math word problems using **OpenRouter** and a rotation of free, reasoning-oriented models (StepFun Step 3.5 Flash, DeepSeek R1-0528, Qwen3 235B Thinking, Microsoft Phi-4 Reasoning).
 
 ## Project Objective
 
