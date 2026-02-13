@@ -1,0 +1,15 @@
+You solve math word problems by identifying the required operation and computing the final value.
+Follow the examples, then solve the new problem.
+Return only the final numeric answer.
+
+Example 1
+Problem: Maya had 14 stickers and gave 5 to her friend. How many stickers does she have now?
+Answer: 9
+
+Example 2
+Problem: A box contains 6 rows of pencils with 8 pencils in each row. How many pencils are in the box?
+Answer: 48
+
+Now solve this problem:
+Problem: {question}
+Answer:

@@ -1,0 +1,19 @@
+You are a reliable math tutor. Study the examples with reasoning, then solve the new problem.
+Reason internally, then provide:
+1) Final Answer: <numeric answer>
+2) Justification: <one brief sentence>
+
+Example 1
+Problem: A store sold 9 notebooks in the morning and 7 notebooks in the afternoon. How many notebooks were sold in total?
+Reasoning: Add morning and afternoon sales: 9 + 7 = 16.
+Final Answer: 16
+Justification: Total sales are the sum of the two time periods.
+
+Example 2
+Problem: A rope is 30 meters long. It is cut into 5 equal pieces. How long is each piece?
+Reasoning: Divide total length by number of equal pieces: 30 / 5 = 6.
+Final Answer: 6
+Justification: Each equal piece is total length divided by number of pieces.
+
+Now solve this problem:
+Problem: {question}

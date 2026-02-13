@@ -1,0 +1,62 @@
+[
+  {
+    "question": "Liam buys 3 notebooks for $4 each. How much does he spend in total?",
+    "answer": "12"
+  },
+  {
+    "question": "A baker made 24 cupcakes and packed them equally into 6 boxes. How many cupcakes are in each box?",
+    "answer": "4"
+  },
+  {
+    "question": "A car travels 55 miles per hour for 3 hours. How many miles does it travel?",
+    "answer": "165"
+  },
+  {
+    "question": "Nina saves $18 each week for 7 weeks, then gets an extra $10 gift. How much money does she have?",
+    "answer": "136"
+  },
+  {
+    "question": "The perimeter of a rectangle is 50 cm. Its length is 15 cm. What is its width?",
+    "answer": "10"
+  },
+  {
+    "question": "A jacket costs $96 and is on sale for 25% off. What is the sale price?",
+    "answer": "72"
+  },
+  {
+    "question": "A taxi charges a $3 base fee plus $2.5 per mile. What is the total cost for a 6-mile trip?",
+    "answer": "18"
+  },
+  {
+    "question": "A water tank has 120 liters. If 35 liters are used, then 20 liters are added, how many liters are in the tank now?",
+    "answer": "105"
+  },
+  {
+    "question": "If 4 pens cost $6, how much do 10 pens cost at the same rate?",
+    "answer": "15"
+  },
+  {
+    "question": "On Monday, a runner completed half of a race. On Tuesday, she completed one-fourth of the race. If 9 km remain, what is the total race distance?",
+    "answer": "36"
+  },
+  {
+    "question": "A recipe needs 2.5 cups of flour per cake. How many cups are needed for 4 cakes?",
+    "answer": "10"
+  },
+  {
+    "question": "The average of 5 test scores is 82. The first four scores sum to 320. What is the fifth score?",
+    "answer": "90"
+  },
+  {
+    "question": "What is the simple interest on $1200 at 5% per year for 2 years?",
+    "answer": "120"
+  },
+  {
+    "question": "A storage box is 9 cm long, 4 cm wide, and 5 cm high. What is its volume in cubic centimeters?",
+    "answer": "180"
+  },
+  {
+    "question": "In a class, the ratio of boys to girls is 2:3 and there are 30 students in total. How many girls are there?",
+    "answer": "18"
+  }
+]
